@@ -1,0 +1,535 @@
+{
+ "sections": [
+  {
+   "id": "u7_exA0",
+   "title": "Exercise A — Gerund vs Infinitive — تمارين الكتاب (ص 137)",
+   "lesson": "Gerund vs Infinitive — تمارين الكتاب",
+   "category": "activity",
+   "source": "المادة العلمية 2027 — gpt-paid v1.15 (UNITS_ALL)",
+   "items": [
+    {
+     "no": 1,
+     "type": "fill",
+     "q": "1. I enjoy ___ (swim) in the sea. → swimming",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 2,
+     "type": "fill",
+     "q": "2. She decided ___ (study) medicine. → to study",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 3,
+     "type": "fill",
+     "q": "3. They avoided ___ (make) noise. → making",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 4,
+     "type": "fill",
+     "q": "4. He stopped ___ (smoke) last year. (quit forever) → smoking",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 5,
+     "type": "fill",
+     "q": "5. He stopped ___ (buy) a newspaper. (in order to) → to buy",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 6,
+     "type": "fill",
+     "q": "6. I hope ___ (see) you soon. → to see",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 7,
+     "type": "fill",
+     "q": "7. I remember ___ (post) the letter. (I did post it already) → posting",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 8,
+     "type": "fill",
+     "q": "8. Did you remember ___ (lock) the door? (before leaving) → to lock",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 9,
+     "type": "fill",
+     "q": "9. She suggested ___ (go) to the cinema. → going",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 10,
+     "type": "fill",
+     "q": "10. He managed ___ (finish) on time. → to finish",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 11,
+     "type": "fill",
+     "q": "11. I'd like ___ (visit) you next week. → to visit",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 12,
+     "type": "fill",
+     "q": "12. Would you mind ___ (wait) a moment? → waiting",
+     "answer": "",
+     "options": []
+    }
+   ]
+  },
+  {
+   "id": "u7_exB1",
+   "title": "Exercise B — Word Formations — تمارين الكتاب (ص 91)",
+   "lesson": "Word Formations — تمارين الكتاب",
+   "category": "activity",
+   "source": "المادة العلمية 2027 — gpt-paid v1.15 (UNITS_ALL)",
+   "items": [
+    {
+     "no": 1,
+     "type": "fill",
+     "q": "1. admit, admission; enroll, enrollment",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 2,
+     "type": "fill",
+     "q": "2. apply, application; enhance, enhancement",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 3,
+     "type": "fill",
+     "q": "3. attend, attendance; register, registration",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 4,
+     "type": "fill",
+     "q": "4. apply, application; enroll, enrollment",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 5,
+     "type": "fill",
+     "q": "5. enhance, enhancement; attend, attendance",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 6,
+     "type": "fill",
+     "q": "6. enroll, enrollment; apply, application",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 7,
+     "type": "fill",
+     "q": "7. register, registration; apply, application",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 8,
+     "type": "fill",
+     "q": "8. enhance, enhancement; admit, admittance",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 9,
+     "type": "fill",
+     "q": "9. register, registration; apply, application",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 10,
+     "type": "fill",
+     "q": "10. Apply, application; register, registration",
+     "answer": "",
+     "options": []
+    }
+   ]
+  },
+  {
+   "id": "u7_exC2",
+   "title": "Exercise C — Future Tenses — تمارين الكتاب (ص 98)",
+   "lesson": "Future Tenses — تمارين الكتاب",
+   "category": "activity",
+   "source": "المادة العلمية 2027 — gpt-paid v1.15 (UNITS_ALL)",
+   "items": [
+    {
+     "no": 1,
+     "type": "fill",
+     "q": "Future Simple (will):",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 2,
+     "type": "fill",
+     "q": "1. I think she (will like/will be liking) the work. → will like",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 3,
+     "type": "fill",
+     "q": "2. I hope she (will do/will be doing) better this time. → will do",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 4,
+     "type": "fill",
+     "q": "3. The weather is bad. I hope ___ (be) sunny tomorrow. → will be",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 5,
+     "type": "fill",
+     "q": "Present Continuous for future:",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 6,
+     "type": "fill",
+     "q": "1. She (is meeting/meets) the manager tomorrow. → is meeting",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 7,
+     "type": "fill",
+     "q": "2. He (leaves/is leaving) for Cairo this week. → is leaving",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 8,
+     "type": "fill",
+     "q": "Present Simple for future:",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 9,
+     "type": "fill",
+     "q": "1. Volunteer training (begins/is beginning) on the first. → begins",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 10,
+     "type": "fill",
+     "q": "2. The train (leaves/will leave) at 11:00. → leaves",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 11,
+     "type": "fill",
+     "q": "Going to:",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 12,
+     "type": "fill",
+     "q": "1. Dana (is going to volunteer/volunteers) when she has more time. → is going to volunteer",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 13,
+     "type": "fill",
+     "q": "2. I'm sorry, I can't go. (I will go/I'm going to go) to the dentist. → I'm going to go",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 14,
+     "type": "fill",
+     "q": "3. I decided ___ (learn) English. → I was going to learn English. (Future in Past)",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 15,
+     "type": "fill",
+     "q": "Future in the Past:",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 16,
+     "type": "fill",
+     "q": "1. He is going to be a librarian. He decided he ___. → He was going to be a librarian.",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 17,
+     "type": "fill",
+     "q": "2. I'm going to learn Chinese. I decided ___. → I was going to learn Chinese.",
+     "answer": "",
+     "options": []
+    },
+    {
+     "no": 18,
+     "type": "fill",
+     "q": "3. The internet will be working again soon. Our teacher promised that ___. → would be working again.",
+     "answer": "",
+     "options": []
+    }
+   ]
+  },
+  {
+   "id": "u7_m1",
+   "title": "Meaning 1",
+   "lesson": "Meanings",
+   "category": "vocabulary",
+   "source": "المادة العلمية 2027",
+   "items": [
+    {
+     "no": 1,
+     "type": "fill",
+     "q": "I enjoy ___ (swim) in the sea.",
+     "answer": "swimming",
+     "options": []
+    }
+   ]
+  },
+  {
+   "id": "u7_m2",
+   "title": "Meaning 2",
+   "lesson": "Meanings",
+   "category": "vocabulary",
+   "source": "المادة العلمية 2027",
+   "items": [
+    {
+     "no": 1,
+     "type": "fill",
+     "q": "She decided ___ (study) medicine.",
+     "answer": "to study",
+     "options": []
+    }
+   ]
+  },
+  {
+   "id": "u7_m3",
+   "title": "Meaning 3",
+   "lesson": "Meanings",
+   "category": "vocabulary",
+   "source": "المادة العلمية 2027",
+   "items": [
+    {
+     "no": 1,
+     "type": "fill",
+     "q": "He stopped ___ (smoke) last year. (quit forever)",
+     "answer": "smoking",
+     "options": []
+    }
+   ]
+  },
+  {
+   "id": "u7_m4",
+   "title": "Meaning 4",
+   "lesson": "Meanings",
+   "category": "vocabulary",
+   "source": "المادة العلمية 2027",
+   "items": [
+    {
+     "no": 1,
+     "type": "fill",
+     "q": "He stopped ___ (buy) a newspaper. (in order to)",
+     "answer": "to buy",
+     "options": []
+    }
+   ]
+  },
+  {
+   "id": "u7_m5",
+   "title": "Meaning 5",
+   "lesson": "Meanings",
+   "category": "vocabulary",
+   "source": "المادة العلمية 2027",
+   "items": [
+    {
+     "no": 1,
+     "type": "fill",
+     "q": "Did you remember ___ (lock) the door? (before leaving)",
+     "answer": "to lock",
+     "options": []
+    }
+   ]
+  },
+  {
+   "id": "u7_m6",
+   "title": "Meaning 6",
+   "lesson": "Meanings",
+   "category": "vocabulary",
+   "source": "المادة العلمية 2027",
+   "items": [
+    {
+     "no": 1,
+     "type": "fill",
+     "q": "I remember ___ (post) the letter. (I already posted it)",
+     "answer": "posting",
+     "options": []
+    }
+   ]
+  },
+  {
+   "id": "u7_m7",
+   "title": "Meaning 7",
+   "lesson": "Meanings",
+   "category": "vocabulary",
+   "source": "المادة العلمية 2027",
+   "items": [
+    {
+     "no": 1,
+     "type": "fill",
+     "q": "admit → noun",
+     "answer": "admission",
+     "options": []
+    }
+   ]
+  },
+  {
+   "id": "u7_m8",
+   "title": "Meaning 8",
+   "lesson": "Meanings",
+   "category": "vocabulary",
+   "source": "المادة العلمية 2027",
+   "items": [
+    {
+     "no": 1,
+     "type": "fill",
+     "q": "apply → noun",
+     "answer": "application",
+     "options": []
+    }
+   ]
+  },
+  {
+   "id": "u7_m9",
+   "title": "Meaning 9",
+   "lesson": "Meanings",
+   "category": "vocabulary",
+   "source": "المادة العلمية 2027",
+   "items": [
+    {
+     "no": 1,
+     "type": "fill",
+     "q": "enhance → noun",
+     "answer": "enhancement",
+     "options": []
+    }
+   ]
+  },
+  {
+   "id": "u7_m10",
+   "title": "Meaning 10",
+   "lesson": "Meanings",
+   "category": "vocabulary",
+   "source": "المادة العلمية 2027",
+   "items": [
+    {
+     "no": 1,
+     "type": "fill",
+     "q": "attend → noun",
+     "answer": "attendance",
+     "options": []
+    }
+   ]
+  },
+  {
+   "id": "u7_m11",
+   "title": "Meaning 11",
+   "lesson": "Meanings",
+   "category": "vocabulary",
+   "source": "المادة العلمية 2027",
+   "items": [
+    {
+     "no": 1,
+     "type": "fill",
+     "q": "register → noun",
+     "answer": "registration",
+     "options": []
+    }
+   ]
+  },
+  {
+   "id": "u7_m12",
+   "title": "Meaning 12",
+   "lesson": "Meanings",
+   "category": "vocabulary",
+   "source": "المادة العلمية 2027",
+   "items": [
+    {
+     "no": 1,
+     "type": "fill",
+     "q": "Present simple for future example",
+     "answer": "The class starts at 6:00. (جدول ثابت)",
+     "options": []
+    }
+   ]
+  },
+  {
+   "id": "u7_m13",
+   "title": "Meaning 13",
+   "lesson": "Meanings",
+   "category": "vocabulary",
+   "source": "المادة العلمية 2027",
+   "items": [
+    {
+     "no": 1,
+     "type": "fill",
+     "q": "Present continuous for future example",
+     "answer": "I am meeting Ali at 5:00. (ترتيب ثابت)",
+     "options": []
+    }
+   ]
+  },
+  {
+   "id": "u7_m14",
+   "title": "Meaning 14",
+   "lesson": "Meanings",
+   "category": "vocabulary",
+   "source": "المادة العلمية 2027",
+   "items": [
+    {
+     "no": 1,
+     "type": "fill",
+     "q": "Future in the Past: I'm going to learn Arabic. I decided ___",
+     "answer": "I was going to learn Arabic.",
+     "options": []
+    }
+   ]
+  }
+ ]
+}
