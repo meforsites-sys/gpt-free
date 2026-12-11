@@ -49,3 +49,9 @@
 ملاحظة صريحة: هذا الـ workflow لم يُختبر تنفيذًا فعليًا في بيئة العمل الحالية (لا شبكة فيها)، وفق أمر التنفيذ الذي يمنع ادعاء جاهزية غير مُثبتة — إن فشل فافحص سجل المهمة في تبويب Actions.
 
 يبقى `blank.yml` القديم كما هو دون تعديل في هذا الفرع.
+
+## بناء APK وإصداره (GitHub Actions)
+- يوجد workflow جاهز `.github/workflows/build-apk.yml` يبني APK التصحيح عند كل push إلى `main` ويرفعه كـ Artifact.
+- التشغيل اليدوي: تبويب Actions ← Build Android APK ← Run workflow.
+- البناء محلياً: `gradle --no-daemon :app:assembleDebug` أو `./gradlew assembleDebug` (JDK 17 + Android SDK).
+- APK موقّع بإصدار (Release): أضف الأسرار `KEYSTORE_BASE64` و`KEYSTORE_PASSWORD` و`KEY_ALIAS` و`KEY_PASSWORD` في `Settings > Secrets and variables > Actions`. لا تُرفع ملفات `*.jks` أو كلمات المرور إلى المستودع أبداً (مستثناة في `.gitignore`).

@@ -4,3 +4,11 @@ local.properties
 *.iml
 /build/
 /app/build/
+
+# --- APK build ignore (keys must never be committed) ---
+*.jks
+*.keystore
+*.keystore-pass
+*.bak
+*.bak2
+*.apk
